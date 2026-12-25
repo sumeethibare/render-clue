@@ -1,6 +1,6 @@
 {
   "name": "render-clue",
-  "version": "0.1.0-beta.0",
+  "version": "0.1.0-beta.1",
   "description": "Show what changed when a React component rendered again.",
   "type": "module",
   "sideEffects": false,
