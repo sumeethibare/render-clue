@@ -45,11 +45,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sumeethibare/why-render.git"
+    "url": "git+https://github.com/sumeethibare/render-clue.git"
   },
-  "homepage": "https://github.com/sumeethibare/why-render#readme",
+  "homepage": "https://github.com/sumeethibare/render-clue#readme",
   "bugs": {
-    "url": "https://github.com/sumeethibare/why-render/issues"
+    "url": "https://github.com/sumeethibare/render-clue/issues"
   },
   "engines": {
     "node": ">=18.0.0"
